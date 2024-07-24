@@ -1,459 +1,836 @@
 # Rotina de dois cursos
 `https://www.udemy.com/course/nodejs-avancado/`
+</br>
+
 `https://www.udemy.com/course/api-graphql-nestjs/?couponCode=MCLARENT71824`
 ##### Horário da manha
 ```bash
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 05:45am → 06:00am: Acordar e tomar banho
+- 06:00am → 06:20am: Café da manhã
+- 06:20am → 06:30am: Organizar e preparar o ambiente de desenvolvimento
 
-- 6:30 - 6:40
-- 6:40 - 7:30: Configuração do ambiente de desenvolvimento
-- 7:30 - 8:00
+- 06:30am → 07:00am: Configuração do ambiente
+- 07:00am → 07:30am
+- 07:30am → 08:00am
 
-- 8:00 - 8:30
-- 8:30 - 9:00
-- 9:00 - 9:30
-- 9:30 - 10:00
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00
-- 11:00 - 11:30: Café da manhã
+- 08:00am → 08:30am
+- 08:30am → 09:00am: Configuração do ambiente
+- 09:00am → 09:30am
+- 09:30am → 10:00am
+- 10:00am → 10:30am
+- 10:30am → 11:00am
+- 11:00am → 11:30am: Café da manhã
+- 11:30am → 12:00pm: Prática do conteúdo da manhã
+- 12:00pm → 13:00pm: Almoço
 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+- 13:00pm → 13:30pm
+- 13:30pm → 14:00pm
+- 14:00pm → 14:30pm
+
+- 14:30pm → 15:00pm
+- 15:00pm → 15:30pm
+- 15:30pm → 16:00pm
+- 16:00pm → 16:30pm: Revisão geral do conteúdo
+- 16:30pm → 16:50pm: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+- 22:30: Chegada em casa
 ```
+
 ### Semana 1 
 #### Segunda-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 6:40: Introdução ao curso
-- 6:40 - 7:30: Configuração do ambiente de desenvolvimento
-- 7:30 - 8:00: Revisão de JavaScript (seção de revisão rápida, se disponível)
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Introdução e configuração do ambiente
+- 7:00 → 7:30: Revisão de conceitos básicos
+- 7:30 → 8:00: Criando um servidor HTTP
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 8:30: Introdução ao curso e GraphQL
-- 8:30 - 9:00: Instalação e configuração do NestJS
-- 9:00 - 9:30: Introdução ao TypeScript
-- 9:30 - 10:00: Fundamentos do GraphQL
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Fundamentos do NestJS
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Introdução ao GraphQL e NestJS
+- 8:30 → 9:00: Configuração do ambiente
+- 9:00 → 9:30: Criando o primeiro resolver
+- 9:30 → 10:00: Criando schemas GraphQL
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de queries
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Docker" → Introdução e conceitos básicos
+- 13:30 → 14:00: Instalando e configurando Docker
+- 14:00 → 14:30: Primeiros passos com Docker
+- 14:30 → 15:00: Criando e gerenciando containers
+- 15:00 → 15:30: Introdução aos volumes Docker
+- 15:30 → 16:00: Prática do conteúdo do curso
+- 16:00 → 16:30: Revisão geral do conteúdo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Terça-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:00: Instalação e configuração do Node.js
-- 7:00 - 7:50: Introdução ao NPM
-- 7:50 - 8:00: Resumo e anotações
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Manipulação de arquivos
+- 7:00 → 7:30: Trabalhando com streams
+- 7:30 → 8:00: Eventos e EventEmitter
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Criação de um novo projeto NestJS
-- 9:00 - 9:30: Estrutura de pastas e arquivos no NestJS
-- 9:30 - 10:00: Primeira API GraphQL com NestJS
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Tipos e esquemas no GraphQL
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de mutations
+- 8:30 → 9:00: Validação de dados
+- 9:00 → 9:30: Trabalhando com inputs
+- 9:30 → 10:00: Integração com banco de dados
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Criando relacionamentos entre entidades
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Docker" → Rede e networking no Docker
+- 13:30 → 14:00: Criando e gerenciando redes
+- 14:00 → 14:30: Ligando containers em redes
+- 14:30 → 15:00: Introdução aos Docker Compose
+- 15:00 → 15:30: Criando ambientes multi-container
+- 15:30 → 16:00: Prática do conteúdo do curso
+- 16:00 → 16:30: Revisão geral do conteúdo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Quarta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Módulos e pacotes no Node.js
-- 7:20 - 8:00: Sistema de arquivos (File System)
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Trabalhando com buffers
+- 7:00 → 7:30: Criação de módulos
+- 7:30 → 8:00: Trabalhando com pacotes npm
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Resolvers no GraphQL
-- 9:00 - 9:30: Queries básicas
-- 9:30 - 10:00: Mutations no GraphQL
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Validação de dados no GraphQL
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de middlewares
+- 8:30 → 9:00: Autenticação com GraphQL
+- 9:00 → 9:30: Implementação de segurança
+- 9:30 → 10:00: Autorização e roles
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de subscriptions
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Docker" → Gerenciamento de imagens Docker
+- 13:30 → 14:00: Criando Dockerfiles
+- 14:00 → 14:30: Construção de imagens personalizadas
+- 14:30 → 15:00: Publicação de imagens no Docker Hub
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Quinta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:10: Eventos e EventEmitter
-- 7:10 - 8:00: Fluxos (Streams)
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Trabalhando com REST APIs
+- 7:00 → 7:30: Implementação de rotas
+- 7:30 → 8:00: Middleware e manipulação de erros
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Banco de dados com NestJS
-- 9:00 - 9:30: Conexão ao banco de dados
-- 9:30 - 10:00: Repositórios e serviços
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Criação de entidades e relações
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Integração de GraphQL com REST APIs
+- 8:30 → 9:00: Implementação de GraphQL com WebSockets
+- 9:00 → 9:30: Criação de uma API híbrida (REST + GraphQL)
+- 9:30 → 10:00: Implementação de resolvers assíncronos
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Testes avançados em GraphQL
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Design Patterns com TypeScript" → Introdução ao curso
+- 13:30 → 14:00: Padrão Singleton
+- 14:00 → 14:30: Padrão Factory Method
+- 14:30 → 15:00: Padrão Abstract Factory
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Sexta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Buffer e Streams: exemplos práticos
-- 7:20 - 8:00: Revisão e reforço do conteúdo da semana
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Trabalhando com WebSockets
+- 7:00 → 7:30: Implementação de chat em tempo real
+- 7:30 → 8:00: Prática e deploy
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Integrando GraphQL com banco de dados
-- 9:00 - 9:30: Operações CRUD com GraphQL
-- 9:30 - 10:00: Operações complexas com GraphQL
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Paginação e filtros
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Optimização de performance em GraphQL
+- 8:30 → 9:00: Implementação de caching
+- 9:00 → 9:30: Monitoramento de performance
+- 9:30 → 10:00: Implementação de logging avançado
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Deploy de APIs GraphQL
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Design Patterns com TypeScript" → Padrão Builder
+- 13:30 → 14:00: Padrão Prototype
+- 14:00 → 14:30: Padrão Adapter
+- 14:30 → 15:00: Padrão Bridge
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 ### Semana 2 
 #### Segunda-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:10: Introdução a APIs RESTful
-- 7:10 - 8:00: Configuração inicial de uma API
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Introdução a servidores Express
+- 7:00 → 7:30: Implementação de rotas com Express
+- 7:30 → 8:00: Middleware em Express
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Autenticação e autorização com GraphQL
-- 9:00 - 9:30: JWT e GraphQL
-- 9:30 - 10:00: Segurança em APIs GraphQL
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Protegendo resolvers
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de resolver avançado
+- 8:30 → 9:00: Uso de diretivas em GraphQL
+- 9:00 → 9:30: Manipulação de arquivos com GraphQL
+- 9:30 → 10:00: Implementação de batch loading
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: GraphQL Federation
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Configuração inicial e conceitos
+- 13:30 → 14:00: Implementação de clean architecture
+- 14:00 → 14:30: Criação de módulos e serviços
+- 14:30 → 15:00: Implementação de controllers
+- 15:00 → 15:30: Criação de rotas
+- 15:30 → 16:00: Prática do conteúdo do curso
+- 16:00 → 16:30: Revisão geral do conteúdo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Terça-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:00: Métodos HTTP e rotas básicas
-- 7:00 - 7:50: Middleware no Express.js
-- 7:50 - 8:00: Prática e exercícios
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de autenticação com JWT
+- 7:00 → 7:30: Autorização com JWT
+- 7:30 → 8:00: Implementação de refresh tokens
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Subscriptions no GraphQL
-- 9:00 - 9:30: Implementação de Websockets
-- 9:30 - 10:00: Eventos em tempo real com GraphQL
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Notificações em tempo real
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de upload de arquivos
+- 8:30 → 9:00: Integração com AWS S3
+- 9:00 → 9:30: Implementação de download de arquivos
+- 9:30 → 10:00: Implementação de GraphQL caching
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de GraphQL subscriptions
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de testes unitários
+- 13:30 → 14:00: Testes end-to-end
+- 14:00 → 14:30: Implementação de segurança avançada
+- 14:30 → 15:00: Monitoramento e logging
+- 15:00 → 15:30: Deploy contínuo
+- 15:30 → 16:00: Prática do conteúdo do curso
+- 16:00 → 16:30: Revisão geral do conteúdo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Quarta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Gerenciamento de erros e logging
-- 7:20 - 8:00: Middleware de tratamento de erros
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de WebSockets com Socket.io
+- 7:00 → 7:30: Criação de chat em tempo real
+- 7:30 → 8:00: Prática com WebSockets
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Upload de arquivos no GraphQL
-- 9:00 - 9:30: Configuração de uploads
-- 9:30 - 10:00: Integração com NestJS
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Testes de funcionalidades de upload
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de GraphQL Apollo Server
+- 8:30 → 9:00: Configuração de Apollo Client
+- 9:00 → 9:30: Integração com React
+- 9:30 → 10:00: GraphQL com React Hooks
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Testes avançados com Apollo
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de serviços REST
+- 13:30 → 14:00: Criação de endpoints
+- 14:00 → 14:30: Implementação de segurança
+- 14:30 → 15:00: Monitoramento e logging
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Quinta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Implementação de testes
-- 7:20 - 8:00: Ferramentas de teste (Mocha, Chai, Jest)
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de autenticação OAuth
+- 7:00 → 7:30: Integração com provedores OAuth
+- 7:30 → 8:00: Implementação de Single Sign-On
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Testes em APIs GraphQL
-- 9:00 - 9:30: Testes de integrações
-- 9:30 - 10:00: Ferramentas de teste
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Testes automatizados
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de GraphQL com TypeORM
+- 8:30 → 9:00: Criação de entidades e relacionamentos
+- 9:00 → 9:30: Manipulação de dados
+- 9:30 → 10:00: Implementação de GraphQL com Mongoose
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de resolvers complexos
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de GraphQL com NestJS
+- 13:30 → 14:00: Criação de schemas e resolvers
+- 14:00 → 14:30: Integração com banco de dados
+- 14:30 → 15:00: Implementação de autenticação e autorização
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Sexta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Sessões e autenticação
-- 7:20 - 8:00: Proteção de rotas
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de caching com Redis
+- 7:00 → 7:30: Integração de Redis com Node.js
+- 7:30 → 8:00: Implementação de cache em APIs
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Performance e otimização de APIs
-- 9:00 - 9:30: Ferramentas de monitoramento
-- 9:30 - 10:00: Ajustes de performance
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Melhorias contínuas
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Integração de GraphQL com Redis
+- 8:30 → 9:00: Implementação de cache em GraphQL
+- 9:00 → 9:30: Monitoramento de performance com Apollo
+- 9:30 → 10:00: Implementação de optimizações de performance
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Deploy de GraphQL com Docker
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de microsserviços
+- 13:30 → 14:00: Criação de microsserviços com NestJS
+- 14:00 → 14:30: Implementação de comunicação entre serviços
+- 14:30 → 15:00: Integração de microsserviços com Kafka
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 ### Semana 3 
 #### Segunda-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:10: Socket.io para comunicação em tempo real
-- 7:10 - 8:00: Integração com API externa
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de streams com Node.js
+- 7:00 → 7:30: Criação de streams personalizadas
+- 7:30 → 8:00: Implementação de streams de leitura e escrita
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Desenvolvimento de funcionalidades principais
-- 9:00 - 9:30: Criação de tipos e resolvers
-- 9:30 - 10:00: Integração com banco de dados
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Testes das funcionalidades implementadas
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de GraphQL com MongoDB
+- 8:30 → 9:00: Criação de schemas e resolvers com Mongoose
+- 9:00 → 9:30: Implementação de queries e mutations com MongoDB
+- 9:30 → 10:00: Integração com banco de dados NoSQL
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de segurança com GraphQL
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de micro frontends
+- 13:30 → 14:00: Criação de micro frontends com React
+- 14:00 → 14:30: Integração de micro frontends com backend
+- 14:30 → 15:00: Implementação de comunicação entre micro frontends
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Terça-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Integração contínua (CI/CD)
-- 7:20 - 8:00: Deploy de uma aplicação Node.js
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de CI/CD com GitHub Actions
+- 7:00 → 7:30: Configuração de pipelines de CI/CD
+- 7:30 → 8:00: Automação de testes e deploy
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Implementação de autenticação e autorização
-- 9:00 - 9:30: Integração com JWT
-- 9:30 - 10:00: Proteção de rotas e resolvers
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Testes de segurança
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de CI/CD para APIs GraphQL
+- 8:30 → 9:00: Automação de testes em GraphQL
+- 9:00 → 9:30: Deploy contínuo com Docker
+- 9:30 → 10:00: Monitoramento de performance com Prometheus
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de logging centralizado
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de testes avançados
+- 13:30 → 14:00: Testes de integração
+- 14:00 → 14:30: Implementação de testes de carga
+- 14:30 → 15:00: Monitoramento de performance com Grafana
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Quarta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Testes unitários e de integração
-- 7:20 - 8:00: Ferramentas de teste (Mocha, Chai, Jest)
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de autenticação com Auth0
+- 7:00 → 7:30: Integração com provedores Auth0
+- 7:30 → 8:00: Implementação de Single Sign-On com Auth0
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Implementação de uploads de arquivos
-- 9:00 - 9:30: Configuração e gerenciamento de uploads
-- 9:30 - 10:00: Integração de uploads com GraphQL
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Testes de funcionalidades de upload
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de GraphQL com Prisma
+- 8:30 → 9:00: Criação de esquemas com Prisma
+- 9:00 → 9:30: Implementação de resolvers com Prisma
+- 9:30 → 10:00: Integração com banco de dados SQL
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de segurança com Prisma
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de arquitetura de microservices
+- 13:30 → 14:00: Criação de serviços independentes
+- 14:00 → 14:30: Integração com Message Brokers
+- 14:30 → 15:00: Implementação de comunicação entre serviços
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Quinta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Aplicações em tempo real com WebSockets
-- 7:20 - 8:00: Implementação de notificações
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de segurança em APIs
+- 7:00 → 7:30: Criação de middleware de autenticação
+- 7:30 → 8:00: Implementação de autorização baseada em roles
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Implementação de subscriptions e tempo real
-- 9:00 - 9:30: Configuração de Websockets
-- 9:30 - 10:00: Implementação de eventos em tempo real
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Testes de funcionalidades em tempo real
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de middleware de segurança em GraphQL
+- 8:30 → 9:00: Criação de resolvers protegidos
+- 9:00 → 9:30: Implementação de autorização baseada em roles com GraphQL
+- 9:30 → 10:00: Integração com serviços de autenticação
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de auditoria e logs
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de testes automatizados
+- 13:30 → 14:00: Criação de testes unitários
+- 14:00 → 14:30: Implementação de testes de integração
+- 14:30 → 15:00: Integração com ferramentas de CI/CD
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Sexta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Implementação de monitoramento e logging avançado
-- 7:20 - 8:00: Ferramentas de monitoramento (PM2, New Relic)
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de WebSockets com Node.js
+- 7:00 → 7:30: Criação de APIs em tempo real
+- 7:30 → 8:00: Integração de WebSockets com front-end
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Performance e otimização de APIs GraphQL
-- 9:00 - 9:30: Ferramentas de monitoramento e performance
-- 9:30 - 10:00: Ajustes de performance em resolvers
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Melhorias contínuas e boas práticas
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de subscriptions em GraphQL
+- 8:30 → 9:00: Criação de APIs em tempo real com GraphQL
+- 9:00 → 9:30: Integração de GraphQL subscriptions com front-end
+- 9:30 → 10:00: Monitoramento de performance em APIs em tempo real
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de otimizações de performance
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de arquiteturas escaláveis
+- 13:30 → 14:00: Criação de serviços escaláveis
+- 14:00 → 14:30: Implementação de balanceamento de carga
+- 14:30 → 15:00: Integração com serviços de cloud
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 ### Semana 4 
 #### Segunda-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:10: Revisão dos conceitos de APIs RESTful
-- 7:10 - 8:00: Implementação de funcionalidades avançadas
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de APIs RESTful avançadas
+- 7:00 → 7:30: Criação de rotas complexas
+- 7:30 → 8:00: Integração de middleware avançado
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Revisão e aprimoramento de resolvers
-- 9:00 - 9:30: Otimização de consultas e mutations
-- 9:30 - 10:00: Integração com serviços externos
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Testes de integração com serviços externos
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de APIs GraphQL avançadas
+- 8:30 → 9:00: Criação de queries e mutations complexas
+- 9:00 → 9:30: Implementação de middleware avançado
+- 9:30 → 10:00: Integração com provedores de autenticação
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de autorização avançada
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de arquiteturas reativas
+- 13:30 → 14:00: Criação de serviços reativos
+- 14:00 → 14:30: Integração com bibliotecas reativas
+- 14:30 → 15:00: Implementação de comunicação reativa
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Terça-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Implementação de autenticação OAuth
-- 7:20 - 8:00: Integração com provedores de OAuth
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de microservices com Node.js
+- 7:00 → 7:30: Criação de microservices independentes
+- 7:30 → 8:00: Integração com message brokers
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Implementação de funcionalidades avançadas de GraphQL
-- 9:00 - 9:30: Melhorias em performance e segurança
-- 9:30 - 10:00: Implementação de técnicas de cache
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Ajustes finais de segurança
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de microservices com GraphQL
+- 8:30 → 9:00: Criação de APIs independentes
+- 9:00 → 9:30: Integração de microservices com GraphQL
+- 9:30 → 10:00: Comunicação entre serviços
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de segurança em microservices
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de sistemas distribuídos
+- 13:30 → 14:00: Criação de sistemas distribuídos com Node.js
+- 14:00 → 14:30: Integração com Kafka
+- 14:30 → 15:00: Implementação de comunicação distribuída
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Quarta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Otimização de performance em Node.js
-- 7:20 - 8:00: Técnicas avançadas de caching
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de APIs com Serverless
+- 7:00 → 7:30: Criação de funções Serverless
+- 7:30 → 8:00: Integração com serviços de cloud
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Implementação de técnicas avançadas de GraphQL
-- 9:00 - 9:30: Integração com bibliotecas de terceiros
-- 9:30 - 10:00: Melhorias de performance em consultas
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Testes de performance e carga
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de APIs Serverless com GraphQL
+- 8:30 → 9:00: Criação de resolvers Serverless
+- 9:00 → 9:30: Integração de GraphQL com serviços de cloud
+- 9:30 → 10:00: Monitoramento de APIs Serverless
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de escalabilidade em APIs Serverless
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de sistemas escaláveis
+- 13:30 → 14:00: Criação de arquiteturas escaláveis
+- 14:00 → 14:30: Integração com Kubernetes
+- 14:30 → 15:00: Implementação de escalabilidade com Kubernetes
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
+
 #### Quinta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Implementação de SSR com Node.js
-- 7:20 - 8:00: Técnicas avançadas de renderização
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de APIs GraphQL com segurança avançada
+- 7:00 → 7:30: Criação de middleware personalizado
+- 7:30 → 8:00: Integração de autenticação OAuth
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Integração com ferramentas de analytics
-- 9:00 - 9:30: Implementação de monitoramento avançado
-- 9:30 - 10:00: Ajustes e melhorias contínuas
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Preparação para o deploy
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de autenticação com JWT
+- 8:30 → 9:00: Criação de middleware para autorização
+- 9:00 → 9:30: Integração com provedores de identidade
+- 9:30 → 10:00: Monitoramento e logging de APIs
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de otimizações de desempenho
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de autenticação e autorização avançadas
+- 13:30 → 14:00: Criação de serviços de autenticação centralizados
+- 14:00 → 14:30: Integração com OAuth e OpenID
+- 14:30 → 15:00: Implementação de políticas de segurança
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
 #### Sexta-feira 
 **Manhã** 
-- 5:45 - 6:00: Acordar e tomar banho
-- 6:00 - 6:20: Café da manhã
-- 6:20 - 6:30: Organizar e preparar o ambiente de desenvolvimento
+- 5:45 → 6:00: Acordar e tomar banho
+- 6:00 → 6:20: Café da manhã
+- 6:20 → 6:30: Organizar e preparar o ambiente de desenvolvimento
 
-**Curso "Node.js Avançado" (6:30 - 8:00 AM)** 
-- 6:30 - 7:20: Revisão e melhorias finais
-- 7:20 - 8:00: Preparação para o deploy
+**Curso "Node.js Avançado" (6:30 → 8:00 AM)** 
+- 6:30 → 7:00: Implementação de caching avançado
+- 7:00 → 7:30: Criação de estratégias de cache
+- 7:30 → 8:00: Integração com Redis e Memcached
 
-**Curso "API GraphQL com NestJS" (8:00 - 11:30 AM)** 
-- 8:00 - 9:00: Revisão e ajustes finais
-- 9:00 - 9:30: Preparação para o deploy
-- 9:30 - 10:00: Testes finais de performance
-- 10:00 - 10:30: Revisão dos conteúdos
-- 10:30 - 11:00: Melhoria contínua
-- 11:00 - 11:30: Café da manhã
+**Curso "API GraphQL com NestJS" (8:00 → 11:30 AM)** 
+- 8:00 → 8:30: Implementação de caching em GraphQL
+- 8:30 → 9:00: Criação de resolvers com cache
+- 9:00 → 9:30: Integração com Redis para cache de dados
+- 9:30 → 10:00: Monitoramento de performance de cache
+- 10:00 → 10:30: Revisão dos conteúdos
+- 10:30 → 11:00: Implementação de otimizações de cache
+- 11:00 → 11:30: Café da manhã
+- 11:30 → 12:00: Prática do conteúdo da manhã
+- 12:00 → 13:00: Almoço
 
-**Prática e almoço** 
-- 11:30 - 12:00: Prática do conteúdo da manhã
-- 12:00 - 13:00: Almoço
+**Tarde** 
+- 13:00 → 13:30: Curso "Node.js Avançado com Clean Architecture, NestJS e TypeScript" → Implementação de cache distribuído
+- 13:30 → 14:00: Criação de estratégias de cache distribuído
+- 14:00 → 14:30: Integração com serviços de cache distribuído
+- 14:30 → 15:00: Implementação de políticas de invalidation
+- 15:00 → 15:30: Prática do conteúdo do curso
+- 15:30 → 16:00: Revisão geral do conteúdo
+- 16:00 → 16:30: Preparação para o próximo módulo
+- 16:30 → 16:50: Preparação para sair
+- 16:50pm → 17:50pm: Pegar o ônibus
+
+**Faculdade** 
+- 19:00pm → 21:45pm: Aulas da faculdade
+
+**Noite** 
+- 22:30: Chegada em casa
+
+Essa rotina cobre um período de quatro semanas, com conteúdos e tópicos organizados de forma sequencial e lógica, abrangendo os cursos e a preparação para a faculdade.
+
 ### Resumo Final 
 Com essa organização, você consegue seguir uma rotina estruturada de estudo, abordando os dois cursos de forma eficiente e produtiva, aproveitando ao máximo os horários disponíveis. Boa sorte com seus estudos!
 
 Esta rotina detalhada deve permitir que você avance nos dois cursos de maneira organizada e eficiente, assegurando que os tópicos mais difíceis do curso "API GraphQL com NestJS" sejam abordados em horários adequados para uma melhor assimilação do conteúdo. Boa sorte com seus estudos!
+
 ## FaQ!
 1. Sumario dos dois curso
 2. Quais conhecimentos irei adquirir
@@ -468,98 +845,192 @@ Esta rotina detalhada deve permitir que você avance nos dois cursos de maneira 
 11. Quais ferramentas de Dev eu irei utilizar nos dois cursos
 
 ## Quais stacks a ser dominada
-### Node.js Avançado 
- 
-- **Node.js** : Domínio completo do ambiente de execução JavaScript, incluindo gerenciamento de erros, middleware, autenticação, sockets, testes, e CI/CD.
-- **Express.js** : Framework web para Node.js, incluindo conceitos avançados de middleware, roteamento, e gerenciamento de sessões.
-- **Socket.io** : Comunicação em tempo real entre cliente e servidor.
-- **Ferramentas de Teste** : Mocha, Chai, Jest para testes unitários e de integração.
-- **Ferramentas de Monitoramento e Logging** : PM2, New Relic.
-- **Gerenciamento de Dependências e Configurações** : CI/CD, deploy de aplicações Node.js.
-- **Técnicas de Performance e Otimização** : Caching, SSR (Server-Side Rendering).
-- **Autenticação e Autorização** : Integração com provedores OAuth.
-### API GraphQL com NestJS 
- 
-- **NestJS** : Framework progressivo de Node.js para a construção de aplicações eficientes, escaláveis e testáveis.
-- **GraphQL** : Linguagem de consulta para APIs, incluindo tipos, resolvers, mutations, e subscriptions.
-- **JWT (JSON Web Tokens)** : Para autenticação e autorização em APIs.
-- **Upload de Arquivos em GraphQL** : Configuração e integração.
-- **Ferramentas de Teste** : Ferramentas e práticas de testes em GraphQL e NestJS.
-- **Integração com Banco de Dados** : Implementação de queries eficientes e otimização de performance.
-- **WebSockets** : Implementação de funcionalidades em tempo real.
-- **Ferramentas de Performance e Monitoramento** : Técnicas e ferramentas para otimização e monitoramento de APIs.
-- **Deploy e Integração Contínua** : Preparação e práticas para deploy e CI/CD.
-### Outras Ferramentas e Conceitos 
-- **CI/CD** : Integração Contínua e Deploy Contínuo.
-- **Testes Automatizados** : Testes unitários, de integração e de segurança.
-- **Boas Práticas de Desenvolvimento** : Segurança, performance, e monitoramento.
+Para uma rotina de estudos tão robusta, é essencial focar em várias stacks que são fundamentais para um desenvolvedor full-stack, especialmente no contexto de desenvolvimento backend avançado e integração com tecnologias de contêineres e padrões de design. Aqui estão as stacks principais que você estará dominando com base nos cursos e a rotina que você mencionou:
 
-Esses conhecimentos combinados vão te permitir dominar a construção e manutenção de aplicações web complexas e escaláveis, desde o desenvolvimento backend com Node.js e Express, até a construção de APIs eficientes e otimizadas com GraphQL e NestJS.
+### Backend Development 
+1. **Node.js** 
+  → Desenvolvimento de APIs RESTful
+  → Integração com diferentes bancos de dados
+  → Performance e escalabilidade de aplicações
+ 
+2. **NestJS** 
+  → Desenvolvimento de APIs GraphQL
+  → Arquitetura modular e injeção de dependências
+  → Autenticação e autorização
+ 
+3. **TypeScript** 
+  → Tipagem estática e segura
+  → Desenvolvimento orientado a objetos
+  → Integração com Node.js e NestJS
+
+### DevOps and Containerization 
+1. **Docker** 
+  → Criação e gerenciamento de contêineres
+  → Configuração de Dockerfiles e Docker Compose
+  → Orquestração de contêineres com Kubernetes
+ 
+2. **Kubernetes** 
+  → Gerenciamento de clusters de contêineres
+  → Implementação de políticas de escalabilidade
+  → Integração com serviços de cloud
+
+### Design Patterns 
+1. **Design Patterns em TypeScript** 
+  → Implementação de padrões de design como Singleton, Factory, Strategy, etc.
+  → Boas práticas de design de software
+  → Arquitetura limpa e escalável
+
+### Advanced Topics in Node.js 
+1. **Clean Architecture** 
+  → Separação de preocupações
+  → Arquitetura em camadas
+  → Integração de dependências de maneira modular
+ 
+2. **Serverless Architectures** 
+  → Implementação de funções serverless
+  → Integração com serviços de cloud
+  → Monitoramento e escalabilidade de funções serverless
+
+### Security and Performance 
+1. **Authentication and Authorization** 
+  → Implementação de OAuth e JWT
+  → Criação de middleware de segurança
+  → Integração com provedores de identidade
+ 
+2. **Caching Strategies** 
+  → Implementação de caching com Redis e Memcached
+  → Estratégias de cache distribuído
+  → Monitoramento e performance de cache
+
+### Continuous Integration/Continuous Deployment (CI/CD) 
+1. **Automation Pipelines** 
+  → Configuração de pipelines de CI/CD
+  → Automação de testes e deploys
+  → Integração com serviços de CI/CD como GitHub Actions, Jenkins, etc.
+
+### Performance Monitoring and Optimization 
+1. **Monitoring Tools** 
+  → Implementação de ferramentas de monitoramento
+  → Análise de performance de APIs
+  → Otimização de código e consultas de banco de dados
+
+### Soft Skills 
+1. **Problem Solving** 
+  → Abordagens e técnicas para resolução de problemas complexos
+  → Pensamento crítico e analítico
+ 
+2. **Team Collaboration** 
+  → Colaboração em projetos de equipe
+  → Ferramentas de comunicação e gestão de projetos
+
+Dominar essas stacks e tópicos irá equipá-lo com um conjunto abrangente de habilidades necessárias para enfrentar desafios complexos no desenvolvimento de software moderno e em larga escala.
+
 ## Conhecimentos adquiridos
+Com base nos cursos e rotina de estudo planejados, você irá adquirir uma série de conhecimentos e habilidades que são fundamentais para um desenvolvedor full-stack avançado. Aqui está um resumo detalhado dos conhecimentos adquiridos:
 
-Após finalizar os cursos "Node.js Avançado" e "API GraphQL com NestJS," você adquirirá uma ampla gama de conhecimentos avançados e habilidades práticas. Aqui estão alguns dos principais conhecimentos e habilidades que você desenvolverá:
-### Curso "Node.js Avançado" 
-1. **Configuração de Ambiente de Desenvolvimento** :
-  - Configurar e otimizar seu ambiente para desenvolvimento em Node.js.
-2. **Revisão de JavaScript** :
-  - Reforçar conceitos importantes de JavaScript essenciais para programação em Node.js.
-3. **Gerenciamento de Pacotes com NPM** :
-  - Utilizar o Node Package Manager (NPM) para gerenciar dependências e pacotes.
-4. **Módulos e Pacotes** :
-  - Criar e usar módulos e pacotes no Node.js.
-5. **Sistema de Arquivos (File System)** : 
-  - Manipular arquivos e diretórios utilizando o módulo `fs`.
-6. **Eventos e EventEmitter** :
-  - Trabalhar com o sistema de eventos e o padrão de eventos no Node.js.
-7. **Streams** :
-  - Entender e utilizar fluxos para manipulação eficiente de dados.
-8. **APIs RESTful** :
-  - Criar e configurar APIs RESTful usando Express.js.
-9. **Middleware no Express.js** :
-  - Implementar middlewares para manipulação de requisições e respostas.
-10. **Banco de Dados com MongoDB e Mongoose** :
-  - Conectar e manipular dados em um banco de dados MongoDB utilizando o Mongoose.
-11. **Autenticação e Autorização** :
-  - Implementar autenticação e autorização utilizando JWT.
-12. **Comunicação em Tempo Real com Socket.io** :
-  - Implementar funcionalidades de comunicação em tempo real utilizando Socket.io.
-13. **Integração Contínua e Deploy** :
-  - Configurar pipelines de CI/CD e realizar deploy de aplicações Node.js.
-14. **Testes** :
-  - Escrever testes unitários e de integração para suas aplicações.
-15. **Segurança e Boas Práticas** :
-  - Implementar práticas de segurança e otimização para suas aplicações Node.js.
-### Curso "API GraphQL com NestJS" 
+### Desenvolvimento Backend 
+1. **Node.js** 
+  → Desenvolvimento de APIs RESTful e GraphQL.
+  → Manipulação de sistemas de arquivos e streams.
+  → Implementação de módulos nativos.
+  → Gerenciamento de processos e performance de aplicativos.
+  → Integração com bancos de dados (SQL e NoSQL).
  
-1. **Fundamentos de GraphQL** :
-  - Entender a linguagem de consulta GraphQL e seus principais conceitos.
-2. **Configuração do NestJS** :
-  - Configurar e inicializar projetos com o framework NestJS.
-3. **Introdução ao TypeScript** :
-  - Utilizar TypeScript para desenvolvimento de aplicações robustas e tipadas.
-4. **Criação de APIs GraphQL** :
-  - Desenvolver APIs utilizando GraphQL e integrar com o NestJS.
-5. **Queries e Mutations** :
-  - Definir e implementar queries e mutations em GraphQL.
-6. **Validação de Dados** :
-  - Validar dados de entrada em resolvers GraphQL.
-7. **Banco de Dados com NestJS** :
-  - Integrar e manipular bancos de dados utilizando o NestJS.
-8. **Autenticação e Autorização** :
-  - Implementar autenticação e autorização em APIs GraphQL utilizando JWT.
-9. **Subscriptions e Tempo Real** :
-  - Implementar subscriptions para funcionalidades em tempo real.
-10. **Uploads de Arquivos** :
-  - Configurar e gerenciar uploads de arquivos em APIs GraphQL.
-11. **Testes em APIs GraphQL** :
-  - Escrever e executar testes para funcionalidades GraphQL.
-12. **Performance e Otimização** :
-  - Melhorar a performance e otimizar APIs GraphQL.
-13. **Deploy e Monitoramento** :
-  - Preparar e realizar deploy de aplicações NestJS, além de monitorar a performance em produção.
-14. **Documentação** :
-  - Documentar APIs e criar documentação para desenvolvedores e usuários finais.
+2. **NestJS** 
+  → Criação de APIs com GraphQL.
+  → Implementação de middlewares, pipes, guards, e interceptors.
+  → Desenvolvimento modular e injeção de dependências.
+  → Implementação de autenticação e autorização (JWT, OAuth).
+  → Estruturação e escalabilidade de projetos.
+ 
+3. **TypeScript** 
+  → Tipagem estática para maior segurança e previsibilidade no código.
+  → Desenvolvimento orientado a objetos.
+  → Uso de interfaces, classes abstratas e genéricos.
+  → Integração de TypeScript com Node.js e frameworks como NestJS.
+  → Melhores práticas e padrões de design em TypeScript.
 
-Com esses conhecimentos, você estará preparado para desenvolver e manter aplicações avançadas e escaláveis utilizando Node.js e NestJS, além de criar APIs poderosas e eficientes com GraphQL.
+### DevOps e Contêinerização 
+1. **Docker** 
+  → Criação e gerenciamento de contêineres.
+  → Escrita de Dockerfiles e uso de Docker Compose.
+  → Construção de imagens eficientes e seguras.
+  → Deploy e escalabilidade de aplicações com Docker.
+  → Integração de Docker com ferramentas CI/CD.
+ 
+2. **Kubernetes** 
+  → Gerenciamento de clusters de contêineres.
+  → Configuração de deployments, services, e ingress controllers.
+  → Implementação de políticas de escalabilidade automática.
+  → Monitoramento e recuperação de falhas em aplicações.
+  → Uso de Helm para gerenciamento de pacotes Kubernetes.
+
+### Padrões de Design 
+1. **Design Patterns em TypeScript** 
+  → Implementação de padrões de design como Singleton, Factory, Strategy, Observer, etc.
+  → Aplicação de boas práticas de design de software.
+  → Criação de soluções modulares e escaláveis.
+  → Utilização de princípios SOLID.
+  → Arquitetura limpa e desacoplamento de código.
+
+### Tópicos Avançados em Node.js 
+1. **Clean Architecture** 
+  → Separação de preocupações.
+  → Arquitetura em camadas.
+  → Manutenção e escalabilidade de projetos.
+  → Integração de dependências de maneira modular.
+  → Testabilidade e flexibilidade de sistemas.
+ 
+2. **Serverless Architectures** 
+  → Implementação de funções serverless.
+  → Integração com serviços de cloud (AWS Lambda, Azure Functions).
+  → Monitoramento e escalabilidade de funções serverless.
+  → Criação de APIs com Lambda e API Gateway.
+  → Implementação de event-driven architectures.
+
+### Segurança e Performance 
+1. **Autenticação e Autorização** 
+  → Implementação de OAuth e JWT.
+  → Criação de middleware de segurança.
+  → Integração com provedores de identidade.
+  → Gerenciamento de sessões e tokens.
+  → Implementação de políticas de segurança robustas.
+ 
+2. **Caching Strategies** 
+  → Implementação de caching com Redis e Memcached.
+  → Estratégias de cache distribuído.
+  → Monitoramento e otimização de cache.
+  → Utilização de cache para melhorar a performance de APIs.
+  → Gerenciamento de cache em ambientes distribuídos.
+
+### Continuous Integration/Continuous Deployment (CI/CD) 
+1. **Pipelines de Automação** 
+  → Configuração de pipelines de CI/CD.
+  → Automação de testes e deploys.
+  → Integração com serviços de CI/CD como GitHub Actions, Jenkins, etc.
+  → Monitoramento e notificação de builds.
+  → Implementação de práticas DevOps para entrega contínua.
+
+### Monitoramento e Otimização de Performance 
+1. **Ferramentas de Monitoramento** 
+  → Implementação de ferramentas de monitoramento (Prometheus, Grafana).
+  → Análise de performance de APIs.
+  → Otimização de código e consultas de banco de dados.
+  → Identificação e resolução de gargalos de performance.
+  → Monitoramento de métricas de aplicação e infra-estrutura.
+
+### Habilidades Adicionais 
+1. **Problem Solving** 
+  → Abordagens e técnicas para resolução de problemas complexos.
+  → Pensamento crítico e analítico.
+  → Estruturação de soluções de forma eficiente.
+ 
+2. **Colaboração em Equipe** 
+  → Trabalho colaborativo em projetos de equipe.
+  → Utilização de ferramentas de comunicação e gestão de projetos (Trello, Jira).
+  → Participação em code reviews e pair programming.
+  → Desenvolvimento de soft skills como comunicação e liderança.
+
+Esses conhecimentos e habilidades irão equipá-lo para enfrentar desafios complexos no desenvolvimento de software moderno, tornando-se um desenvolvedor full-stack altamente competente e versátil.
 
 ---
