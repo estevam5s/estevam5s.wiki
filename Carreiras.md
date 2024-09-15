@@ -1,8 +1,9 @@
 - Engenheiro de dados
 - Engenheiro de Software
 - IoT Developer
-- Cyber Security (Consultor, Pentester)
+- Cyber Security (Consultor, Pentester, Instrutor de Hardware Hacking)
 - Analista de Redes
 - Analista de DBA
 - DevOPS
+- Infraestrutura
 - Consultor
