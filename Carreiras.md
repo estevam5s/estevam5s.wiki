@@ -1,0 +1,8 @@
+- Engenheiro de dados
+- Engenheiro de Software
+- IoT Developer
+- Cyber Security (Consultor, Pentester)
+- Analista de Redes
+- Analista de DBA
+- DevOPS
+- Consultor
